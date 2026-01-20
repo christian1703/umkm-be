@@ -1,0 +1,202 @@
+[2026-01-04T16:57:26.435] [ERROR] default - Unhandled error: SyntaxError: Expected double-quoted property name in JSON at position 441 (line 21 column 1)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\body-parser\lib\types\json.js:74:19)
+    at C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\body-parser\lib\read.js:163:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:507:28)
+    at IncomingMessage.emit (node:domain:489:12)
+    at endReadableNT (node:internal/streams/readable:1696:12) {
+  expose: true,
+  statusCode: 400,
+  status: 400,
+  body: '{\r\n' +
+    '  "type": "INCOMING",\r\n' +
+    '  "channel": "TRANSFER BANK",\r\n' +
+    '  "transactionDate": "2026-01-04T10:30:00.000Z",\r\n' +
+    '  "amount": 80000,\r\n' +
+    '  "file": "bukti-transfer-001.jpg",\r\n' +
+    '  "detail": [\r\n' +
+    '    {\r\n' +
+    '        "id": "ayam-bakar-1",\r\n' +
+    '        "name": "Ayam Bakar Spesial",\r\n' +
+    '        "quantity": 3,\r\n' +
+    '        "amount": 25000\r\n' +
+    '    }, \r\n' +
+    '    {\r\n' +
+    '        "id": "esteh-1",\r\n' +
+    '        "name": "Es Teh Tawar",\r\n' +
+    '        "quantity": 5,\r\n' +
+    '        "amount": 1000\r\n' +
+    '    }\r\n' +
+    '  ],\r\n' +
+    '}\r\n',
+  type: 'entity.parse.failed'
+}
+[2026-01-04T17:06:20.351] [ERROR] default - Error fetching users: QueryFailedError: invalid input syntax for type uuid: "2faeb07a-8372-40b5-94cd-80be0f8bcdffss"
+    at PostgresQueryRunner.query (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\typeorm\src\driver\postgres\PostgresQueryRunner.ts:325:19)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async SelectQueryBuilder.loadRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3868:25)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3614:26)
+    at async SelectQueryBuilder.getRawAndEntities (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1671:29)
+    at async SelectQueryBuilder.getOne (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1698:25)
+    at async getDetailTransaction (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\src\transaksi\controller\get-detail.ts:13:23) {
+  query: 'SELECT "Transaksi"."id" AS "Transaksi_id", "Transaksi"."type" AS "Transaksi_type", "Transaksi"."channel" AS "Transaksi_channel", "Transaksi"."transaction_date" AS "Transaksi_transaction_date", "Transaksi"."amount" AS "Transaksi_amount", "Transaksi"."is_deleted" AS "Transaksi_is_deleted", "Transaksi"."detail" AS "Transaksi_detail", "Transaksi"."file" AS "Transaksi_file" FROM "transactions" "Transaksi" WHERE (("Transaksi"."id" = $1) AND ("Transaksi"."is_deleted" = $2)) LIMIT 1',
+  parameters: [ '2faeb07a-8372-40b5-94cd-80be0f8bcdffss', false ],
+  driverError: error: invalid input syntax for type uuid: "2faeb07a-8372-40b5-94cd-80be0f8bcdffss"
+      at C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\pg\lib\client.js:545:17
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async PostgresQueryRunner.query (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\typeorm\src\driver\postgres\PostgresQueryRunner.ts:254:25)
+      at async SelectQueryBuilder.loadRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3868:25)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3614:26)
+      at async SelectQueryBuilder.getRawAndEntities (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1671:29)
+      at async SelectQueryBuilder.getOne (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1698:25)
+      at async getDetailTransaction (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\src\transaksi\controller\get-detail.ts:13:23) {
+    length: 170,
+    severity: 'ERROR',
+    code: '22P02',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: "unnamed portal parameter $1 = '...'",
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'uuid.c',
+    line: '138',
+    routine: 'string_to_uuid'
+  },
+  length: 170,
+  severity: 'ERROR',
+  code: '22P02',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: "unnamed portal parameter $1 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'uuid.c',
+  line: '138',
+  routine: 'string_to_uuid'
+}
+[2026-01-04T17:06:22.236] [ERROR] default - Error fetching users: QueryFailedError: invalid input syntax for type uuid: "2faeb07a-8372-40b5-94cd-80be0f8bcdffss"
+    at PostgresQueryRunner.query (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\typeorm\src\driver\postgres\PostgresQueryRunner.ts:325:19)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async SelectQueryBuilder.loadRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3868:25)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3614:26)
+    at async SelectQueryBuilder.getRawAndEntities (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1671:29)
+    at async SelectQueryBuilder.getOne (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1698:25)
+    at async getDetailTransaction (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\src\transaksi\controller\get-detail.ts:13:23) {
+  query: 'SELECT "Transaksi"."id" AS "Transaksi_id", "Transaksi"."type" AS "Transaksi_type", "Transaksi"."channel" AS "Transaksi_channel", "Transaksi"."transaction_date" AS "Transaksi_transaction_date", "Transaksi"."amount" AS "Transaksi_amount", "Transaksi"."is_deleted" AS "Transaksi_is_deleted", "Transaksi"."detail" AS "Transaksi_detail", "Transaksi"."file" AS "Transaksi_file" FROM "transactions" "Transaksi" WHERE (("Transaksi"."id" = $1) AND ("Transaksi"."is_deleted" = $2)) LIMIT 1',
+  parameters: [ '2faeb07a-8372-40b5-94cd-80be0f8bcdffss', false ],
+  driverError: error: invalid input syntax for type uuid: "2faeb07a-8372-40b5-94cd-80be0f8bcdffss"
+      at C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\pg\lib\client.js:545:17
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async PostgresQueryRunner.query (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\typeorm\src\driver\postgres\PostgresQueryRunner.ts:254:25)
+      at async SelectQueryBuilder.loadRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3868:25)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3614:26)
+      at async SelectQueryBuilder.getRawAndEntities (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1671:29)
+      at async SelectQueryBuilder.getOne (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1698:25)
+      at async getDetailTransaction (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\src\transaksi\controller\get-detail.ts:13:23) {
+    length: 170,
+    severity: 'ERROR',
+    code: '22P02',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: "unnamed portal parameter $1 = '...'",
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'uuid.c',
+    line: '138',
+    routine: 'string_to_uuid'
+  },
+  length: 170,
+  severity: 'ERROR',
+  code: '22P02',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: "unnamed portal parameter $1 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'uuid.c',
+  line: '138',
+  routine: 'string_to_uuid'
+}
+[2026-01-04T17:06:34.840] [ERROR] default - Error fetching users: QueryFailedError: invalid input syntax for type uuid: "2faeb07a-8372-40b5-94cd-80be0f8bcdffss"
+    at PostgresQueryRunner.query (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\typeorm\src\driver\postgres\PostgresQueryRunner.ts:325:19)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async SelectQueryBuilder.loadRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3868:25)
+    at async SelectQueryBuilder.executeEntitiesAndRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3614:26)
+    at async SelectQueryBuilder.getRawAndEntities (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1671:29)
+    at async SelectQueryBuilder.getOne (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1698:25)
+    at async getDetailTransaction (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\src\transaksi\controller\get-detail.ts:13:23) {
+  query: 'SELECT "Transaksi"."id" AS "Transaksi_id", "Transaksi"."type" AS "Transaksi_type", "Transaksi"."channel" AS "Transaksi_channel", "Transaksi"."transaction_date" AS "Transaksi_transaction_date", "Transaksi"."amount" AS "Transaksi_amount", "Transaksi"."is_deleted" AS "Transaksi_is_deleted", "Transaksi"."detail" AS "Transaksi_detail", "Transaksi"."file" AS "Transaksi_file" FROM "transactions" "Transaksi" WHERE (("Transaksi"."id" = $1) AND ("Transaksi"."is_deleted" = $2)) LIMIT 1',
+  parameters: [ '2faeb07a-8372-40b5-94cd-80be0f8bcdffss', false ],
+  driverError: error: invalid input syntax for type uuid: "2faeb07a-8372-40b5-94cd-80be0f8bcdffss"
+      at C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\pg\lib\client.js:545:17
+      at processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async PostgresQueryRunner.query (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\typeorm\src\driver\postgres\PostgresQueryRunner.ts:254:25)
+      at async SelectQueryBuilder.loadRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3868:25)
+      at async SelectQueryBuilder.executeEntitiesAndRawResults (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:3614:26)
+      at async SelectQueryBuilder.getRawAndEntities (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1671:29)
+      at async SelectQueryBuilder.getOne (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\node_modules\src\query-builder\SelectQueryBuilder.ts:1698:25)
+      at async getDetailTransaction (C:\Users\risti\Downloads\Skripsi\Aplikasi\backend\src\transaksi\controller\get-detail.ts:13:23) {
+    length: 170,
+    severity: 'ERROR',
+    code: '22P02',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: "unnamed portal parameter $1 = '...'",
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: 'uuid.c',
+    line: '138',
+    routine: 'string_to_uuid'
+  },
+  length: 170,
+  severity: 'ERROR',
+  code: '22P02',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: "unnamed portal parameter $1 = '...'",
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'uuid.c',
+  line: '138',
+  routine: 'string_to_uuid'
+}
