@@ -24,6 +24,8 @@ export const createTransaction = async (req: Request, res: Response) => {
             file: payload.file
         })
 
+        trx.detail.map(v=>v.id = v4())
+
         const savedTrx = await trxRepo.save(trx)
 
         res.json(savedTrx);
