@@ -43,7 +43,7 @@ import {
     // userId?: number;
   }
 
-  interface DetailOrder{
+  export interface DetailOrder{
     id:string
     name:string
     quantity: number

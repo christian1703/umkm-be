@@ -1718,3 +1718,442 @@
 [2026-01-21T18:30:32.386] [INFO] default - Fetching all users
 [2026-01-21T18:30:32.406] [INFO] default - Found 7 users
 [2026-01-21T18:30:32.408] [INFO] http - POST /transaksi/get-all 200 - 22ms
+[2026-01-21T18:32:21.557] [INFO] default - Database connected successfully
+[2026-01-21T18:32:21.561] [INFO] default - Server running on port 9000
+[2026-01-21T18:32:21.561] [INFO] default - Environment: development
+[2026-01-21T18:32:31.005] [INFO] default - Fetching all users
+[2026-01-21T18:32:31.021] [INFO] default - Found 7 users
+[2026-01-21T18:32:31.027] [INFO] http - POST /transaksi/get-all 200 - 23ms
+[2026-01-21T18:32:54.153] [INFO] default - Fetching all users
+[2026-01-21T18:32:54.178] [INFO] default - Found 7 users
+[2026-01-21T18:32:54.180] [INFO] http - POST /transaksi/get-all 200 - 26ms
+[2026-01-21T18:36:00.525] [INFO] default - Fetching all users
+[2026-01-21T18:36:00.547] [INFO] default - Found 0 users
+[2026-01-21T18:36:00.549] [INFO] http - POST /transaksi/get-all 200 - 24ms
+[2026-01-21T18:36:25.158] [INFO] http - OPTIONS /transaksi/create 200 - 1ms
+[2026-01-21T18:36:25.220] [INFO] http - POST /transaksi/create 200 - 41ms
+[2026-01-21T18:36:25.224] [INFO] default - Fetching all users
+[2026-01-21T18:36:25.229] [INFO] default - Found 1 users
+[2026-01-21T18:36:25.231] [INFO] http - POST /transaksi/get-all 200 - 7ms
+[2026-01-21T18:37:59.612] [INFO] http - OPTIONS /transaksi/create 200 - 1ms
+[2026-01-21T18:37:59.645] [INFO] http - POST /transaksi/create 200 - 31ms
+[2026-01-21T18:37:59.648] [INFO] default - Fetching all users
+[2026-01-21T18:37:59.654] [INFO] default - Found 2 users
+[2026-01-21T18:37:59.655] [INFO] http - POST /transaksi/get-all 200 - 7ms
+[2026-01-21T18:38:12.848] [INFO] default - Fetching all users
+[2026-01-21T18:38:12.872] [INFO] default - Found 2 users
+[2026-01-21T18:38:12.873] [INFO] http - POST /transaksi/get-all 200 - 25ms
+[2026-01-21T18:38:18.538] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-21T18:38:18.551] [INFO] http - POST /transaksi/get-detail 200 - 10ms
+[2026-01-21T18:38:26.519] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-21T18:38:26.526] [INFO] http - POST /transaksi/get-detail 200 - 5ms
+[2026-01-21T18:38:37.218] [INFO] default - Fetching all users
+[2026-01-21T18:38:37.257] [INFO] default - Found 2 users
+[2026-01-21T18:38:37.259] [INFO] http - POST /transaksi/get-all 200 - 41ms
+[2026-01-22T21:56:57.889] [INFO] default - Database connected successfully
+[2026-01-22T21:56:57.894] [INFO] default - Server running on port 9000
+[2026-01-22T21:56:57.894] [INFO] default - Environment: development
+[2026-01-22T21:57:19.615] [INFO] default - Fetching all users
+[2026-01-22T21:57:19.653] [INFO] default - Found 2 users
+[2026-01-22T21:57:19.659] [INFO] http - POST /transaksi/get-all 200 - 45ms
+[2026-01-22T22:02:30.150] [INFO] default - Fetching all users
+[2026-01-22T22:02:30.191] [INFO] default - Found 2 users
+[2026-01-22T22:02:30.193] [INFO] http - POST /transaksi/get-all 200 - 44ms
+[2026-01-22T22:02:30.961] [INFO] default - Fetching all users
+[2026-01-22T22:02:30.965] [INFO] default - Found 2 users
+[2026-01-22T22:02:30.966] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T22:02:54.158] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:02:54.209] [INFO] http - POST /transaksi/get-detail 200 - 22ms
+[2026-01-22T22:03:04.780] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:03:04.801] [INFO] http - POST /transaksi/get-detail 200 - 19ms
+[2026-01-22T22:04:01.108] [INFO] default - Fetching all users
+[2026-01-22T22:04:01.127] [INFO] default - Found 2 users
+[2026-01-22T22:04:01.128] [INFO] http - POST /transaksi/get-all 200 - 20ms
+[2026-01-22T22:04:05.034] [INFO] default - Fetching all users
+[2026-01-22T22:04:05.039] [INFO] default - Found 2 users
+[2026-01-22T22:04:05.040] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T22:05:03.269] [INFO] default - Fetching all users
+[2026-01-22T22:05:03.291] [INFO] default - Found 2 users
+[2026-01-22T22:05:03.293] [INFO] http - POST /transaksi/get-all 200 - 24ms
+[2026-01-22T22:05:32.587] [INFO] default - Fetching all users
+[2026-01-22T22:05:32.605] [INFO] default - Found 2 users
+[2026-01-22T22:05:32.607] [INFO] http - POST /transaksi/get-all 200 - 19ms
+[2026-01-22T22:06:22.446] [INFO] http - OPTIONS /transaksi/create 200 - 1ms
+[2026-01-22T22:06:22.500] [INFO] http - POST /transaksi/create 200 - 51ms
+[2026-01-22T22:06:22.504] [INFO] default - Fetching all users
+[2026-01-22T22:06:22.509] [INFO] default - Found 3 users
+[2026-01-22T22:06:22.510] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T22:06:28.109] [INFO] default - Fetching all users
+[2026-01-22T22:06:28.113] [INFO] default - Found 3 users
+[2026-01-22T22:06:28.114] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:06:53.893] [INFO] default - Database connected successfully
+[2026-01-22T22:06:53.897] [INFO] default - Server running on port 9000
+[2026-01-22T22:06:53.898] [INFO] default - Environment: development
+[2026-01-22T22:06:59.815] [INFO] default - Database connected successfully
+[2026-01-22T22:06:59.821] [INFO] default - Server running on port 9000
+[2026-01-22T22:06:59.822] [INFO] default - Environment: development
+[2026-01-22T22:06:59.979] [INFO] default - Fetching all users
+[2026-01-22T22:06:59.998] [INFO] default - Found 3 users
+[2026-01-22T22:07:00.003] [INFO] http - POST /transaksi/get-all 200 - 25ms
+[2026-01-22T22:07:18.602] [INFO] http - OPTIONS /transaksi/create 200 - 1ms
+[2026-01-22T22:07:18.663] [INFO] http - POST /transaksi/create 200 - 41ms
+[2026-01-22T22:07:18.667] [INFO] default - Fetching all users
+[2026-01-22T22:07:18.673] [INFO] default - Found 4 users
+[2026-01-22T22:07:18.674] [INFO] http - POST /transaksi/get-all 200 - 7ms
+[2026-01-22T22:07:21.731] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:07:21.741] [INFO] http - POST /transaksi/get-detail 200 - 7ms
+[2026-01-22T22:07:24.996] [INFO] http - POST /transaksi/get-detail 200 - 5ms
+[2026-01-22T22:09:13.861] [INFO] default - Fetching all users
+[2026-01-22T22:09:13.887] [INFO] default - Found 4 users
+[2026-01-22T22:09:13.888] [INFO] http - POST /transaksi/get-all 200 - 27ms
+[2026-01-22T22:09:15.163] [INFO] http - OPTIONS /transaksi/get-detail 200 - 2ms
+[2026-01-22T22:09:15.174] [INFO] http - POST /transaksi/get-detail 200 - 8ms
+[2026-01-22T22:12:35.065] [INFO] default - Fetching all users
+[2026-01-22T22:12:35.096] [INFO] default - Found 4 users
+[2026-01-22T22:12:35.104] [INFO] http - POST /transaksi/get-all 200 - 39ms
+[2026-01-22T22:12:37.460] [INFO] default - Fetching all users
+[2026-01-22T22:12:37.466] [INFO] default - Found 4 users
+[2026-01-22T22:12:37.469] [INFO] http - POST /transaksi/get-all 200 - 9ms
+[2026-01-22T22:13:46.463] [INFO] default - Fetching all users
+[2026-01-22T22:13:46.492] [INFO] default - Found 4 users
+[2026-01-22T22:13:46.495] [INFO] http - POST /transaksi/get-all 200 - 33ms
+[2026-01-22T22:13:51.681] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:13:51.689] [INFO] http - POST /transaksi/get-detail 200 - 5ms
+[2026-01-22T22:13:59.146] [INFO] default - Fetching all users
+[2026-01-22T22:13:59.150] [INFO] default - Found 4 users
+[2026-01-22T22:13:59.151] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:15:03.858] [INFO] default - Fetching all users
+[2026-01-22T22:15:03.878] [INFO] default - Found 4 users
+[2026-01-22T22:15:03.880] [INFO] http - POST /transaksi/get-all 200 - 23ms
+[2026-01-22T22:15:04.381] [INFO] default - Fetching all users
+[2026-01-22T22:15:04.385] [INFO] default - Found 4 users
+[2026-01-22T22:15:04.386] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:15:09.855] [INFO] default - Fetching all users
+[2026-01-22T22:15:09.858] [INFO] default - Found 4 users
+[2026-01-22T22:15:09.859] [INFO] http - POST /transaksi/get-all 200 - 4ms
+[2026-01-22T22:15:12.558] [INFO] default - Fetching all users
+[2026-01-22T22:15:12.562] [INFO] default - Found 4 users
+[2026-01-22T22:15:12.563] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:15:20.980] [INFO] default - Fetching all users
+[2026-01-22T22:15:20.984] [INFO] default - Found 4 users
+[2026-01-22T22:15:20.985] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:15:34.332] [INFO] default - Fetching all users
+[2026-01-22T22:15:34.349] [INFO] default - Found 4 users
+[2026-01-22T22:15:34.350] [INFO] http - POST /transaksi/get-all 200 - 18ms
+[2026-01-22T22:15:35.934] [INFO] default - Fetching all users
+[2026-01-22T22:15:35.937] [INFO] default - Found 4 users
+[2026-01-22T22:15:35.939] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:15:52.505] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:15:52.527] [INFO] http - POST /transaksi/get-detail 200 - 20ms
+[2026-01-22T22:17:16.815] [INFO] default - Fetching all users
+[2026-01-22T22:17:16.837] [INFO] default - Found 4 users
+[2026-01-22T22:17:16.839] [INFO] http - POST /transaksi/get-all 200 - 24ms
+[2026-01-22T22:17:18.859] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:17:18.865] [INFO] http - POST /transaksi/get-detail 200 - 4ms
+[2026-01-22T22:17:22.804] [INFO] http - POST /transaksi/get-detail 200 - 5ms
+[2026-01-22T22:17:34.344] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:17:34.367] [INFO] http - POST /transaksi/get-detail 200 - 20ms
+[2026-01-22T22:17:51.675] [INFO] default - Fetching all users
+[2026-01-22T22:17:51.696] [INFO] default - Found 4 users
+[2026-01-22T22:17:51.697] [INFO] http - POST /transaksi/get-all 200 - 22ms
+[2026-01-22T22:17:58.895] [INFO] default - Fetching all users
+[2026-01-22T22:17:58.898] [INFO] default - Found 4 users
+[2026-01-22T22:17:58.899] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:18:01.954] [INFO] default - Fetching all users
+[2026-01-22T22:18:01.958] [INFO] default - Found 4 users
+[2026-01-22T22:18:01.960] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T22:18:29.951] [INFO] default - Fetching all users
+[2026-01-22T22:18:29.969] [INFO] default - Found 4 users
+[2026-01-22T22:18:29.970] [INFO] http - POST /transaksi/get-all 200 - 19ms
+[2026-01-22T22:18:37.676] [INFO] default - Fetching all users
+[2026-01-22T22:18:37.679] [INFO] default - Found 4 users
+[2026-01-22T22:18:37.681] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:18:45.572] [INFO] default - Fetching all users
+[2026-01-22T22:18:45.576] [INFO] default - Found 4 users
+[2026-01-22T22:18:45.577] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:18:52.562] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:18:52.569] [INFO] http - POST /transaksi/get-detail 200 - 4ms
+[2026-01-22T22:23:27.990] [INFO] default - Fetching all users
+[2026-01-22T22:23:28.009] [INFO] default - Found 4 users
+[2026-01-22T22:23:28.010] [INFO] http - POST /transaksi/get-all 200 - 20ms
+[2026-01-22T22:24:26.659] [INFO] default - Fetching all users
+[2026-01-22T22:24:26.679] [INFO] default - Found 4 users
+[2026-01-22T22:24:26.680] [INFO] http - POST /transaksi/get-all 200 - 21ms
+[2026-01-22T22:24:27.391] [INFO] default - Fetching all users
+[2026-01-22T22:24:27.395] [INFO] default - Found 4 users
+[2026-01-22T22:24:27.396] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:26:43.950] [WARN] default - 404 - Route not found: OPTIONS /api/transaksi/delete
+[2026-01-22T22:26:43.951] [INFO] http - OPTIONS /api/transaksi/delete 404 - 2ms
+[2026-01-22T22:27:54.354] [INFO] default - Database connected successfully
+[2026-01-22T22:27:54.359] [INFO] default - Server running on port 9000
+[2026-01-22T22:27:54.360] [INFO] default - Environment: development
+[2026-01-22T22:28:21.976] [INFO] default - Database connected successfully
+[2026-01-22T22:28:21.980] [INFO] default - Server running on port 9000
+[2026-01-22T22:28:21.981] [INFO] default - Environment: development
+[2026-01-22T22:28:27.243] [INFO] default - Database connected successfully
+[2026-01-22T22:28:27.248] [INFO] default - Server running on port 9000
+[2026-01-22T22:28:27.249] [INFO] default - Environment: development
+[2026-01-22T22:28:30.132] [INFO] default - Database connected successfully
+[2026-01-22T22:28:30.136] [INFO] default - Server running on port 9000
+[2026-01-22T22:28:30.137] [INFO] default - Environment: development
+[2026-01-22T22:28:33.836] [INFO] default - Database connected successfully
+[2026-01-22T22:28:33.841] [INFO] default - Server running on port 9000
+[2026-01-22T22:28:33.841] [INFO] default - Environment: development
+[2026-01-22T22:28:51.027] [INFO] default - Database connected successfully
+[2026-01-22T22:28:51.031] [INFO] default - Server running on port 9000
+[2026-01-22T22:28:51.032] [INFO] default - Environment: development
+[2026-01-22T22:28:56.625] [INFO] http - OPTIONS /transaksi/delete 200 - 6ms
+[2026-01-22T22:28:56.689] [INFO] http - POST /transaksi/delete 200 - 40ms
+[2026-01-22T22:28:56.694] [INFO] default - Fetching all users
+[2026-01-22T22:28:56.701] [INFO] default - Found 3 users
+[2026-01-22T22:28:56.703] [INFO] http - POST /transaksi/get-all 200 - 9ms
+[2026-01-22T22:28:58.957] [INFO] http - POST /transaksi/delete 200 - 16ms
+[2026-01-22T22:28:58.961] [INFO] default - Fetching all users
+[2026-01-22T22:28:58.965] [INFO] default - Found 2 users
+[2026-01-22T22:28:58.967] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T22:29:04.167] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:29:04.174] [INFO] http - POST /transaksi/get-detail 200 - 5ms
+[2026-01-22T22:29:08.322] [INFO] http - OPTIONS /transaksi/delete 200 - 1ms
+[2026-01-22T22:29:08.343] [INFO] http - POST /transaksi/delete 200 - 18ms
+[2026-01-22T22:29:08.347] [INFO] default - Fetching all users
+[2026-01-22T22:29:08.351] [INFO] default - Found 1 users
+[2026-01-22T22:29:08.352] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:29:11.033] [INFO] default - Fetching all users
+[2026-01-22T22:29:11.036] [INFO] default - Found 1 users
+[2026-01-22T22:29:11.037] [INFO] http - POST /transaksi/get-all 200 - 4ms
+[2026-01-22T22:32:36.899] [INFO] default - Fetching all users
+[2026-01-22T22:32:36.923] [INFO] default - Found 1 users
+[2026-01-22T22:32:36.925] [INFO] http - POST /transaksi/get-all 200 - 27ms
+[2026-01-22T22:32:39.394] [INFO] http - OPTIONS /transaksi/delete 200 - 1ms
+[2026-01-22T22:32:39.410] [INFO] http - POST /transaksi/delete 200 - 14ms
+[2026-01-22T22:32:39.414] [INFO] default - Fetching all users
+[2026-01-22T22:32:39.418] [INFO] default - Found 0 users
+[2026-01-22T22:32:39.420] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T22:33:46.560] [INFO] http - OPTIONS /transaksi/create 200 - 1ms
+[2026-01-22T22:33:46.600] [INFO] http - POST /transaksi/create 200 - 38ms
+[2026-01-22T22:33:46.604] [INFO] default - Fetching all users
+[2026-01-22T22:33:46.608] [INFO] default - Found 1 users
+[2026-01-22T22:33:46.609] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T22:33:49.123] [INFO] http - OPTIONS /transaksi/get-detail 200 - 0ms
+[2026-01-22T22:33:49.131] [INFO] http - POST /transaksi/get-detail 200 - 5ms
+[2026-01-22T22:34:14.005] [INFO] default - Fetching all users
+[2026-01-22T22:34:14.023] [INFO] default - Found 1 users
+[2026-01-22T22:34:14.025] [INFO] http - POST /transaksi/get-all 200 - 20ms
+[2026-01-22T22:41:36.819] [INFO] default - Fetching all users
+[2026-01-22T22:41:36.842] [INFO] default - Found 1 users
+[2026-01-22T22:41:36.843] [INFO] http - POST /transaksi/get-all 200 - 24ms
+[2026-01-22T22:41:44.840] [INFO] default - Fetching all users
+[2026-01-22T22:41:44.844] [INFO] default - Found 1 users
+[2026-01-22T22:41:44.846] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T22:41:45.548] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T22:41:45.554] [INFO] http - POST /transaksi/get-detail 200 - 4ms
+[2026-01-22T22:42:38.142] [INFO] default - Fetching all users
+[2026-01-22T22:42:38.166] [INFO] default - Found 1 users
+[2026-01-22T22:42:38.169] [INFO] http - POST /transaksi/get-all 200 - 27ms
+[2026-01-22T22:42:59.062] [INFO] default - Fetching all users
+[2026-01-22T22:42:59.081] [INFO] default - Found 1 users
+[2026-01-22T22:42:59.082] [INFO] http - POST /transaksi/get-all 200 - 20ms
+[2026-01-22T22:43:03.027] [INFO] http - OPTIONS /transaksi/get-detail 200 - 0ms
+[2026-01-22T22:43:03.034] [INFO] http - POST /transaksi/get-detail 200 - 4ms
+[2026-01-22T22:43:55.681] [INFO] default - Fetching all users
+[2026-01-22T22:43:55.701] [INFO] default - Found 1 users
+[2026-01-22T22:43:55.703] [INFO] http - POST /transaksi/get-all 200 - 22ms
+[2026-01-22T22:44:32.876] [INFO] http - OPTIONS /transaksi/get-detail 200 - 0ms
+[2026-01-22T22:44:32.904] [INFO] http - POST /transaksi/get-detail 200 - 25ms
+[2026-01-22T22:55:12.465] [INFO] default - Fetching all users
+[2026-01-22T22:55:12.508] [INFO] default - Found 1 users
+[2026-01-22T22:55:12.509] [INFO] http - POST /transaksi/get-all 200 - 45ms
+[2026-01-22T22:55:15.933] [INFO] default - Fetching all users
+[2026-01-22T22:55:15.938] [INFO] default - Found 1 users
+[2026-01-22T22:55:15.939] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T22:55:32.398] [INFO] http - OPTIONS /transaksi/delete 200 - 1ms
+[2026-01-22T22:55:32.441] [INFO] http - POST /transaksi/delete 200 - 41ms
+[2026-01-22T22:55:32.445] [INFO] default - Fetching all users
+[2026-01-22T22:55:32.448] [INFO] default - Found 0 users
+[2026-01-22T22:55:32.449] [INFO] http - POST /transaksi/get-all 200 - 4ms
+[2026-01-22T23:01:12.501] [INFO] default - Fetching all users
+[2026-01-22T23:01:12.522] [INFO] default - Found 0 users
+[2026-01-22T23:01:12.523] [INFO] http - POST /transaksi/get-all 200 - 22ms
+[2026-01-22T23:01:20.044] [INFO] default - Fetching all users
+[2026-01-22T23:01:20.047] [INFO] default - Found 0 users
+[2026-01-22T23:01:20.049] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T23:01:21.586] [INFO] default - Fetching all users
+[2026-01-22T23:01:21.590] [INFO] default - Found 0 users
+[2026-01-22T23:01:21.591] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T23:10:05.088] [INFO] default - Database connected successfully
+[2026-01-22T23:10:05.092] [INFO] default - Server running on port 9000
+[2026-01-22T23:10:05.093] [INFO] default - Environment: development
+[2026-01-22T23:10:05.212] [INFO] default - Fetching all users
+[2026-01-22T23:10:05.225] [INFO] default - Found 0 users
+[2026-01-22T23:10:05.230] [INFO] http - POST /transaksi/get-all 200 - 19ms
+[2026-01-22T23:10:09.837] [INFO] http - OPTIONS /transaksi/create 200 - 2ms
+[2026-01-22T23:10:09.910] [INFO] http - POST /transaksi/create 201 - 42ms
+[2026-01-22T23:10:09.916] [INFO] default - Fetching all users
+[2026-01-22T23:10:09.925] [INFO] default - Found 1 users
+[2026-01-22T23:10:09.926] [INFO] http - POST /transaksi/get-all 200 - 10ms
+[2026-01-22T23:10:37.341] [INFO] default - Fetching all users
+[2026-01-22T23:10:37.383] [INFO] default - Found 1 users
+[2026-01-22T23:10:37.385] [INFO] http - POST /transaksi/get-all 200 - 45ms
+[2026-01-22T23:10:57.926] [INFO] default - Fetching all users
+[2026-01-22T23:10:57.961] [INFO] default - Found 1 users
+[2026-01-22T23:10:57.967] [INFO] http - POST /transaksi/get-all 200 - 42ms
+[2026-01-22T23:11:06.402] [INFO] default - Fetching all users
+[2026-01-22T23:11:06.408] [INFO] default - Found 0 users
+[2026-01-22T23:11:06.409] [INFO] http - POST /transaksi/get-all 200 - 8ms
+[2026-01-22T23:12:22.528] [INFO] default - Database connected successfully
+[2026-01-22T23:12:22.534] [INFO] default - Server running on port 9000
+[2026-01-22T23:12:22.534] [INFO] default - Environment: development
+[2026-01-22T23:12:35.768] [INFO] default - Database connected successfully
+[2026-01-22T23:12:35.772] [INFO] default - Server running on port 9000
+[2026-01-22T23:12:35.772] [INFO] default - Environment: development
+[2026-01-22T23:12:59.192] [INFO] http - OPTIONS /transaksi/create 200 - 6ms
+[2026-01-22T23:12:59.267] [INFO] http - POST /transaksi/create 201 - 54ms
+[2026-01-22T23:12:59.273] [INFO] default - Fetching all users
+[2026-01-22T23:12:59.281] [INFO] default - Found 1 users
+[2026-01-22T23:12:59.283] [INFO] http - POST /transaksi/get-all 200 - 11ms
+[2026-01-22T23:14:58.342] [INFO] default - Database connected successfully
+[2026-01-22T23:14:58.347] [INFO] default - Server running on port 9000
+[2026-01-22T23:14:58.347] [INFO] default - Environment: development
+[2026-01-22T23:15:12.323] [INFO] default - Database connected successfully
+[2026-01-22T23:15:12.328] [INFO] default - Server running on port 9000
+[2026-01-22T23:15:12.328] [INFO] default - Environment: development
+[2026-01-22T23:15:36.571] [INFO] http - OPTIONS /transaksi/create 200 - 7ms
+[2026-01-22T23:15:36.597] [WARN] default - NO FILE UPLOADED
+[2026-01-22T23:15:36.671] [INFO] http - POST /transaksi/create 201 - 77ms
+[2026-01-22T23:15:36.676] [INFO] default - Fetching all users
+[2026-01-22T23:15:36.686] [INFO] default - Found 2 users
+[2026-01-22T23:15:36.688] [INFO] http - POST /transaksi/get-all 200 - 12ms
+[2026-01-22T23:19:19.588] [INFO] default - Database connected successfully
+[2026-01-22T23:19:19.593] [INFO] default - Server running on port 9000
+[2026-01-22T23:19:19.593] [INFO] default - Environment: development
+[2026-01-22T23:19:28.761] [INFO] http - POST /transaksi/create 201 - 62ms
+[2026-01-22T23:19:28.766] [INFO] default - Fetching all users
+[2026-01-22T23:19:28.775] [INFO] default - Found 3 users
+[2026-01-22T23:19:28.777] [INFO] http - POST /transaksi/get-all 200 - 12ms
+[2026-01-22T23:20:46.677] [INFO] default - Database connected successfully
+[2026-01-22T23:20:46.681] [INFO] default - Server running on port 9000
+[2026-01-22T23:20:46.681] [INFO] default - Environment: development
+[2026-01-22T23:21:29.127] [INFO] default - Database connected successfully
+[2026-01-22T23:21:29.131] [INFO] default - Server running on port 9000
+[2026-01-22T23:21:29.132] [INFO] default - Environment: development
+[2026-01-22T23:21:45.815] [INFO] default - Database connected successfully
+[2026-01-22T23:21:45.820] [INFO] default - Server running on port 9000
+[2026-01-22T23:21:45.820] [INFO] default - Environment: development
+[2026-01-22T23:21:50.758] [INFO] default - Database connected successfully
+[2026-01-22T23:21:50.762] [INFO] default - Server running on port 9000
+[2026-01-22T23:21:50.762] [INFO] default - Environment: development
+[2026-01-22T23:22:15.431] [INFO] default - Database connected successfully
+[2026-01-22T23:22:15.435] [INFO] default - Server running on port 9000
+[2026-01-22T23:22:15.435] [INFO] default - Environment: development
+[2026-01-22T23:22:43.957] [INFO] default - Database connected successfully
+[2026-01-22T23:22:43.962] [INFO] default - Server running on port 9000
+[2026-01-22T23:22:43.963] [INFO] default - Environment: development
+[2026-01-22T23:22:55.205] [INFO] http - POST /transaksi/create 201 - 67ms
+[2026-01-22T23:22:55.211] [INFO] default - Fetching all users
+[2026-01-22T23:22:55.221] [INFO] default - Found 4 users
+[2026-01-22T23:22:55.224] [INFO] http - POST /transaksi/get-all 200 - 14ms
+[2026-01-22T23:23:16.959] [INFO] default - Database connected successfully
+[2026-01-22T23:23:16.963] [INFO] default - Server running on port 9000
+[2026-01-22T23:23:16.963] [INFO] default - Environment: development
+[2026-01-22T23:23:28.975] [INFO] default - Database connected successfully
+[2026-01-22T23:23:28.981] [INFO] default - Server running on port 9000
+[2026-01-22T23:23:28.982] [INFO] default - Environment: development
+[2026-01-22T23:23:33.363] [INFO] http - OPTIONS /transaksi/delete 200 - 5ms
+[2026-01-22T23:23:33.447] [INFO] http - POST /transaksi/delete 200 - 44ms
+[2026-01-22T23:23:33.451] [INFO] default - Fetching all users
+[2026-01-22T23:23:33.458] [INFO] default - Found 3 users
+[2026-01-22T23:23:33.460] [INFO] http - POST /transaksi/get-all 200 - 9ms
+[2026-01-22T23:23:38.851] [INFO] default - Fetching all users
+[2026-01-22T23:23:38.861] [INFO] default - Found 3 users
+[2026-01-22T23:23:38.863] [INFO] http - POST /transaksi/get-all 200 - 12ms
+[2026-01-22T23:23:44.919] [INFO] http - OPTIONS /transaksi/delete 200 - 1ms
+[2026-01-22T23:23:44.947] [INFO] http - POST /transaksi/delete 200 - 25ms
+[2026-01-22T23:23:44.952] [INFO] default - Fetching all users
+[2026-01-22T23:23:44.957] [INFO] default - Found 2 users
+[2026-01-22T23:23:44.959] [INFO] http - POST /transaksi/get-all 200 - 7ms
+[2026-01-22T23:23:51.169] [INFO] http - OPTIONS /transaksi/delete 200 - 1ms
+[2026-01-22T23:23:51.192] [INFO] http - POST /transaksi/delete 200 - 21ms
+[2026-01-22T23:23:51.198] [INFO] default - Fetching all users
+[2026-01-22T23:23:51.203] [INFO] default - Found 1 users
+[2026-01-22T23:23:51.204] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T23:23:55.275] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T23:23:55.289] [INFO] http - POST /transaksi/get-detail 200 - 10ms
+[2026-01-22T23:23:58.699] [INFO] default - Fetching all users
+[2026-01-22T23:23:58.703] [INFO] default - Found 1 users
+[2026-01-22T23:23:58.705] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T23:24:02.845] [INFO] http - OPTIONS /transaksi/delete 200 - 0ms
+[2026-01-22T23:24:02.867] [INFO] http - POST /transaksi/delete 200 - 20ms
+[2026-01-22T23:24:02.873] [INFO] default - Fetching all users
+[2026-01-22T23:24:02.877] [INFO] default - Found 0 users
+[2026-01-22T23:24:02.879] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T23:24:05.624] [INFO] default - Fetching all users
+[2026-01-22T23:24:05.627] [INFO] default - Found 0 users
+[2026-01-22T23:24:05.628] [INFO] http - POST /transaksi/get-all 200 - 4ms
+[2026-01-22T23:24:18.233] [INFO] http - POST /transaksi/create 201 - 52ms
+[2026-01-22T23:24:18.238] [INFO] default - Fetching all users
+[2026-01-22T23:24:18.243] [INFO] default - Found 1 users
+[2026-01-22T23:24:18.245] [INFO] http - POST /transaksi/get-all 200 - 7ms
+[2026-01-22T23:24:28.579] [WARN] default - NO FILE UPLOADED
+[2026-01-22T23:24:28.618] [INFO] http - POST /transaksi/create 201 - 41ms
+[2026-01-22T23:24:28.623] [INFO] default - Fetching all users
+[2026-01-22T23:24:28.627] [INFO] default - Found 2 users
+[2026-01-22T23:24:28.628] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T23:24:31.636] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T23:24:31.645] [INFO] http - POST /transaksi/get-detail 200 - 5ms
+[2026-01-22T23:24:35.236] [INFO] http - OPTIONS /transaksi/delete 200 - 0ms
+[2026-01-22T23:24:35.260] [INFO] http - POST /transaksi/delete 200 - 21ms
+[2026-01-22T23:24:35.265] [INFO] default - Fetching all users
+[2026-01-22T23:24:35.269] [INFO] default - Found 1 users
+[2026-01-22T23:24:35.271] [INFO] http - POST /transaksi/get-all 200 - 6ms
+[2026-01-22T23:25:11.259] [WARN] default - NO FILE UPLOADED
+[2026-01-22T23:25:11.297] [INFO] http - POST /transaksi/create 201 - 39ms
+[2026-01-22T23:25:11.301] [INFO] default - Fetching all users
+[2026-01-22T23:25:11.305] [INFO] default - Found 2 users
+[2026-01-22T23:25:11.306] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T23:25:15.277] [INFO] http - OPTIONS /transaksi/get-detail 200 - 1ms
+[2026-01-22T23:25:15.284] [INFO] http - POST /transaksi/get-detail 200 - 4ms
+[2026-01-22T23:25:19.403] [INFO] http - OPTIONS /transaksi/delete 200 - 1ms
+[2026-01-22T23:25:19.427] [INFO] http - POST /transaksi/delete 200 - 21ms
+[2026-01-22T23:25:19.432] [INFO] default - Fetching all users
+[2026-01-22T23:25:19.436] [INFO] default - Found 1 users
+[2026-01-22T23:25:19.437] [INFO] http - POST /transaksi/get-all 200 - 5ms
+[2026-01-22T23:25:51.925] [INFO] default - Database connected successfully
+[2026-01-22T23:25:51.929] [INFO] default - Server running on port 9000
+[2026-01-22T23:25:51.930] [INFO] default - Environment: development
+[2026-01-22T23:25:59.139] [INFO] default - Database connected successfully
+[2026-01-22T23:25:59.144] [INFO] default - Server running on port 9000
+[2026-01-22T23:25:59.145] [INFO] default - Environment: development
+[2026-01-22T23:26:02.981] [INFO] default - Database connected successfully
+[2026-01-22T23:26:02.985] [INFO] default - Server running on port 9000
+[2026-01-22T23:26:02.986] [INFO] default - Environment: development
+[2026-01-22T23:26:17.480] [INFO] default - Database connected successfully
+[2026-01-22T23:26:17.484] [INFO] default - Server running on port 9000
+[2026-01-22T23:26:17.485] [INFO] default - Environment: development
+[2026-01-22T23:26:40.002] [INFO] default - Database connected successfully
+[2026-01-22T23:26:40.007] [INFO] default - Server running on port 9000
+[2026-01-22T23:26:40.007] [INFO] default - Environment: development
+[2026-01-22T23:27:18.385] [INFO] default - Database connected successfully
+[2026-01-22T23:27:18.390] [INFO] default - Server running on port 9000
+[2026-01-22T23:27:18.391] [INFO] default - Environment: development
+[2026-01-22T23:27:24.841] [INFO] default - Database connected successfully
+[2026-01-22T23:27:24.846] [INFO] default - Server running on port 9000
+[2026-01-22T23:27:24.847] [INFO] default - Environment: development
+[2026-01-22T23:27:37.585] [INFO] http - POST /transaksi/create 201 - 87ms
+[2026-01-22T23:27:37.590] [INFO] default - Fetching all users
+[2026-01-22T23:27:37.601] [INFO] default - Found 2 users
+[2026-01-22T23:27:37.604] [INFO] http - POST /transaksi/get-all 200 - 15ms
+[2026-01-22T23:28:23.573] [INFO] default - Database connected successfully
+[2026-01-22T23:28:23.577] [INFO] default - Server running on port 9000
+[2026-01-22T23:28:23.578] [INFO] default - Environment: development
+[2026-01-22T23:28:32.028] [INFO] http - POST /transaksi/create 201 - 51ms
+[2026-01-22T23:28:32.032] [INFO] default - Fetching all users
+[2026-01-22T23:28:32.043] [INFO] default - Found 3 users
+[2026-01-22T23:28:32.045] [INFO] http - POST /transaksi/get-all 200 - 13ms
+[2026-01-22T23:28:37.111] [INFO] http - OPTIONS /transaksi/get-detail 200 - 2ms
+[2026-01-22T23:28:37.147] [INFO] http - POST /transaksi/get-detail 200 - 7ms
+[2026-01-22T23:29:05.634] [INFO] default - Fetching all users
+[2026-01-22T23:29:05.658] [INFO] default - Found 3 users
+[2026-01-22T23:29:05.660] [INFO] http - POST /transaksi/get-all 200 - 26ms
+[2026-01-22T23:29:08.087] [INFO] default - Fetching all users
+[2026-01-22T23:29:08.092] [INFO] default - Found 3 users
+[2026-01-22T23:29:08.094] [INFO] http - POST /transaksi/get-all 200 - 7ms

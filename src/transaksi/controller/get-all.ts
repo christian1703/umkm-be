@@ -20,6 +20,9 @@ export const getAllTransactions = async (req: Request, res: Response) => {
         },
         where: {
           isDeleted: false
+        },
+        order: {
+          transactionDate: "DESC"
         }
       }
     );
