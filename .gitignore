@@ -24,8 +24,8 @@
 .DS_Store
 *.pem
 
-public
-logs
+/public
+/logs
 
 # debug
 npm-debug.log*
