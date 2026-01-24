@@ -1,8 +1,12 @@
 import { Application, Request, Response } from "express";
+import path from "path";
+import express from "express";
+
 import { logger } from "../utils/logger/logger";
 import { transaksiRouter } from "../transaksi/route/route";
 import { userRouter } from "../user/route/route";
 import { dashboardRouter } from "../dashboard/route/route";
+import { imageHandler } from "../utils/image-handler";
 
 
 // Import your route modules here
@@ -22,6 +26,8 @@ export const registerRoutes = (app: Application) => {
     res.json({ status: "ok" });
   });
 
+  app.use("/images/:filename", imageHandler);
+
   // Register route modules
   app.use(namespace, transaksiRouter);
   app.use(namespace, userRouter);
@@ -33,6 +39,7 @@ export const registerRoutes = (app: Application) => {
     res.status(404).json({
       error: "Not Found",
       path: req.path,
+      method: req.method,
     });
   });
 };
