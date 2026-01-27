@@ -7,12 +7,12 @@ import { User } from "../model/model";
 
 export const updateUser = async (req: Request, res: Response) => {
     try {
-        const { name, username, whatsappNumber, password } = req.body;
+        const { name, whatsapp, password, id } = req.body;
 
         // Validasi input
-        if (!name || !username || !whatsappNumber || !password) {
+        if (!name || !whatsapp || !id) {
             return res.status(400).json({
-                error: "Semua field harus diisi (name, username, password, nomorWa)"
+                error: "Semua field harus diisi (id, nama, password, whatsapp)"
             });
         }
 
@@ -20,7 +20,7 @@ export const updateUser = async (req: Request, res: Response) => {
 
         // Cek apakah username sudah ada
         const existingUser = await UserRepo.findOne({
-            where: { username }
+            where: { id }
         });
 
         if (!existingUser) {
@@ -29,32 +29,31 @@ export const updateUser = async (req: Request, res: Response) => {
             });
         }
 
-        // Hash password
-        const hashedPassword = await bcrypt.hash(password, 10);
+        let payload: any = {
+            name,
+            updatedDate: new Date(),
+            whatsapp: whatsapp,
+        }
 
-        // Create User baru
+        if (password) {
+            const hashedPassword = await bcrypt.hash(password, 10);
+            payload.passwordHash = hashedPassword
+        }
+
         await UserRepo.update(
             { id: existingUser.id },
-            {
-                name,
-                username,
-                passwordHash: hashedPassword,
-                updatedDate: new Date,
-                passwordChanged: true,
-                whatsapp: whatsappNumber,
-            }
+            { ...payload },
         );
 
         const { passwordHash, ...safeUser } = existingUser;
 
-
         res.status(201).json({
-            message: "Kasir berhasil ditambahkan",
+            message: "User berhasil diubah",
             data: safeUser
         });
 
     } catch (error) {
-        logger.error("Error creating User:", error);
+        logger.error("Error updating User:", error);
         res.status(500).json({ error: "Internal server error" });
     }
 };

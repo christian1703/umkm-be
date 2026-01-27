@@ -29,7 +29,7 @@ export const deleteUser = async (req: Request, res: Response) => {
             return res.status(404).json({ error: "Kasir tidak ditemukan" });
         }
 
-        await UserRepo.delete(user)
+        await UserRepo.delete(id)
 
         res.json({
             message: "Kasir berhasil dihapus",
