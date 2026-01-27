@@ -4,11 +4,21 @@ import { logger } from "../../utils/logger/logger";
 import { v4 } from "uuid";
 import bcrypt from "bcrypt";
 import { User } from "../model/model";
+import { defaultPasswordUser } from "../../auth/constant/constant";
 
 // CREATE - Tambah kasir baru
 export const createUser = async (req: Request, res: Response) => {
     try {
-        const { name, username, whatsapp, role } = req.body;
+        const { name, username, whatsapp } = req.body;
+        let role: string = String(req.body?.role || "KASIR").toUpperCase();
+
+        const allowedRoles = ["KASIR", "ADMIN"]
+        
+        if(!allowedRoles.includes(role))
+            return res.status(400).json({
+                error: "Role harus ADMIN atau KASIR"
+            });
+
 
         // Validasi input
         if (!name || !username || !whatsapp) {
@@ -30,8 +40,7 @@ export const createUser = async (req: Request, res: Response) => {
             });
         }
 
-        // Hash password0
-        const hashedPassword = await bcrypt.hash("kasir12345", 10);
+        const hashedPassword = await bcrypt.hash(defaultPasswordUser, 10);
 
         // Create User baru
         const user = UserRepo.create({
@@ -42,7 +51,7 @@ export const createUser = async (req: Request, res: Response) => {
             createdDate: new Date,
             updatedDate: new Date,
             passwordChanged: false,
-            role: role || "KASIR",
+            role: role,
             whatsapp: whatsapp,
         });
 
@@ -52,7 +61,7 @@ export const createUser = async (req: Request, res: Response) => {
         const { passwordHash: _, ...UserData } = savedUser;
 
         res.status(201).json({
-            message: "Kasir berhasil ditambahkan",
+            message: `${role} berhasil ditambahkan`,
             data: UserData
         });
 

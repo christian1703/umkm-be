@@ -16,7 +16,7 @@ export const getAllTransactions = async (req: Request, res: Response) => {
           amount: true,
           file: true,
           transactionDate: true,
-          isDeleted: true
+          isDeleted: true,
         },
         where: {
           isDeleted: false

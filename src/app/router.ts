@@ -1,6 +1,4 @@
 import { Application, Request, Response } from "express";
-import path from "path";
-import express from "express";
 
 import { logger } from "../utils/logger/logger";
 import { transaksiRouter } from "../transaksi/route/route";
@@ -8,15 +6,19 @@ import { userRouter } from "../user/route/route";
 import { dashboardRouter } from "../dashboard/route/route";
 import { imageHandler } from "../utils/image-handler";
 import cors from "cors"
-
-// Import your route modules here
-// import userRoutes from "./routes/userRoutes";
+import { authRouter } from "../auth/route/route";
+import { authMiddleware } from "../utils/auth-handler";
+import cookieParser from "cookie-parser";
 
 const namespace = "/api"
 
 export const registerRoutes = (app: Application) => {
 
-  app.use(cors())
+  app.use(cors({
+    origin: ['http://localhost:3000'],
+    credentials: true
+  }))
+  app.use(cookieParser());
   // Health check
   app.get("/", (req: Request, res: Response) => {
     logger.info("Root endpoint accessed");
@@ -30,6 +32,9 @@ export const registerRoutes = (app: Application) => {
   app.use("/images/:filename", imageHandler);
 
   // Register route modules
+  app.use(namespace, authRouter);
+
+  app.use(namespace, authMiddleware)
   app.use(namespace, transaksiRouter);
   app.use(namespace, userRouter);
   app.use(namespace, dashboardRouter);

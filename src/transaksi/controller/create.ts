@@ -88,7 +88,9 @@ export const createTransaction = [
                 channel: channel as string,
                 amount: Number(amount) || 0,
                 transactionDate: transactionDate ? new Date(transactionDate) : new Date(),
+                createdBy: req.user?.username,
                 updatedDate: new Date(),
+                createdDate: new Date(),
                 isDeleted: false,
                 file: req.file?.filename ?? "",           // or null — depends on your entity
                 detail: detailItems.map((item) => ({

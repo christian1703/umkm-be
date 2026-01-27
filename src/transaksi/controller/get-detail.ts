@@ -26,6 +26,8 @@ export const getDetailTransaction = async (req: Request, res: Response) => {
                 file: true,
                 transactionDate: true,
                 isDeleted: true,
+                createdBy: true,
+                createdDate: true,
                 detail: true
             },
             where: {

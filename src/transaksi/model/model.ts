@@ -3,6 +3,7 @@ import {
     PrimaryGeneratedColumn,
     Column,
     UpdateDateColumn,
+    CreateDateColumn,
   } from "typeorm";
   
   @Entity("transactions")
@@ -24,7 +25,13 @@ import {
   
     @Column({ name: 'is_deleted', default: false })
     isDeleted!: boolean;
+
+    @Column({ length: 100 })
+    createdBy!: string;
   
+    @CreateDateColumn({ name: 'created_date'})
+    createdDate!: Date;
+
     @UpdateDateColumn({ name: 'updated_date'})
     updatedDate!: Date;
 

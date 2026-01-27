@@ -1,0 +1,1 @@
+export const defaultPasswordUser: string = process.env?.DEFAULT_USER_PASSWORD || "password"
