@@ -8,12 +8,12 @@ import { User } from "../model/model";
 // CREATE - Tambah kasir baru
 export const createUser = async (req: Request, res: Response) => {
     try {
-        const { name, username, whatsappNumber, role } = req.body;
+        const { name, username, whatsapp, role } = req.body;
 
         // Validasi input
-        if (!name || !username || !whatsappNumber) {
+        if (!name || !username || !whatsapp) {
             return res.status(400).json({
-                error: "Semua field harus diisi (name, username, password, nomorWa)"
+                error: "Semua field harus diisi (name, username, nomorWa)"
             });
         }
 
@@ -30,8 +30,8 @@ export const createUser = async (req: Request, res: Response) => {
             });
         }
 
-        // Hash password
-        const hashedPassword = await bcrypt.hash("pass1234", 10);
+        // Hash password0
+        const hashedPassword = await bcrypt.hash("kasir12345", 10);
 
         // Create User baru
         const user = UserRepo.create({
@@ -42,8 +42,8 @@ export const createUser = async (req: Request, res: Response) => {
             createdDate: new Date,
             updatedDate: new Date,
             passwordChanged: false,
-            role: role,
-            whatsapp: whatsappNumber,
+            role: role || "KASIR",
+            whatsapp: whatsapp,
         });
 
         const savedUser = await UserRepo.save(user);

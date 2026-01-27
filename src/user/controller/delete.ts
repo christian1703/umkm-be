@@ -4,14 +4,25 @@ import { logger } from "../../utils/logger/logger";
 import { v4 } from "uuid";
 import bcrypt from "bcrypt";
 import { User } from "../model/model";
+import { isUUID } from "validator";
 
 export const deleteUser = async (req: Request, res: Response) => {
     try {
-        const { id } = req.query;
+        let { id } = req.query;
+
+
+        if (!id)
+            return res.status(400).json({ error: "ID Required" });
+
+        id = String(id)
+
+        if (!isUUID(id))
+            return res.status(400).json({ error: "ID Must UUID" });
+
         const UserRepo = AppDataSource.getRepository(User);
 
         const user = await UserRepo.findOne({
-            where: { id: String(id) || "" }
+            where: { id: id || "" }
         });
 
         if (!user) {

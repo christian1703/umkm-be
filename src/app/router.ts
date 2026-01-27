@@ -7,7 +7,7 @@ import { transaksiRouter } from "../transaksi/route/route";
 import { userRouter } from "../user/route/route";
 import { dashboardRouter } from "../dashboard/route/route";
 import { imageHandler } from "../utils/image-handler";
-
+import cors from "cors"
 
 // Import your route modules here
 // import userRoutes from "./routes/userRoutes";
@@ -16,6 +16,7 @@ const namespace = "/api"
 
 export const registerRoutes = (app: Application) => {
 
+  app.use(cors())
   // Health check
   app.get("/", (req: Request, res: Response) => {
     logger.info("Root endpoint accessed");
